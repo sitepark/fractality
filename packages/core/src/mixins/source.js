@@ -187,8 +187,10 @@ export default mixin(
 
             _resolveTreeContext(tree) {
                 const pending = [];
+                // One cache per pass: it is rebuilt with the contexts, so it never serves stale data.
+                const cache = new Map();
                 for (const item of tree.flattenDeep()) {
-                    const resolvedContext = resolver.context(item.context, this).then((ctx) => {
+                    const resolvedContext = resolver.context(item.context, this, cache).then((ctx) => {
                         item.setContext(ctx);
                         return ctx;
                     });

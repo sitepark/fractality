@@ -10,8 +10,24 @@ export default {
         return entity;
     },
 
-    context(context, source) {
+    /**
+     * Resolves `@handle` references in a context.
+     *
+     * `cache` maps referenced entities to their resolved context, so each referenced entity is
+     * resolved only once instead of once per reference. Pass the same cache to share resolved
+     * references across calls; it must not outlive the entities' contexts.
+     */
+    context(context, source, cache = new Map()) {
         const self = this;
+
+        function resolveEntityContext(entity) {
+            let pending = cache.get(entity);
+            if (!pending) {
+                pending = resolve(entity.context);
+                cache.set(entity, pending);
+            }
+            return pending;
+        }
 
         function resolve(obj) {
             if (!obj) {
@@ -67,7 +83,7 @@ export default {
                         }
                         return context;
                     } else {
-                        return resolve(entity.context).then((entityContext) => {
+                        return resolveEntityContext(entity).then((entityContext) => {
                             const clonedContext = _.cloneDeep(entityContext);
                             if (parts.length) {
                                 return _.get(clonedContext, parts.join('.'), null);

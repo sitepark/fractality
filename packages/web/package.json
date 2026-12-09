@@ -36,7 +36,7 @@
     "express": "^5.3.0",
     "fs-extra": "^11.4.1",
     "get-port": "^7.2.0",
-    "js-yaml": "^5.5.0",
+    "js-yaml": "^5.5.1",
     "lodash": "^4.18.1",
     "nunjucks": "^3.2.4",
     "path-to-regexp": "^9.0.1",

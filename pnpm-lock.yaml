@@ -505,8 +505,8 @@ importers:
         specifier: ^8.0.1
         version: 8.0.1(@babel/core@8.1.5)
       '@babel/register':
-        specifier: ^8.1.2
-        version: 8.1.2(@babel/core@8.1.5)
+        specifier: ^8.1.5
+        version: 8.1.5(@babel/core@8.1.5)
       '@fractality/core':
         specifier: workspace:*
         version: link:../core
@@ -1132,8 +1132,8 @@ packages:
     peerDependencies:
       '@babel/core': ^8.0.0
 
-  '@babel/register@8.1.2':
-    resolution: {integrity: sha512-ZzLJg0RjvqcKHsnaFRVa7FDENGRXINoHtC9vT0XG8FpuOW+Jb/L/sMLXKiIzjN8wD4gL6ui6hUWuDderLyJH6Q==}
+  '@babel/register@8.1.5':
+    resolution: {integrity: sha512-2lwga+SjKNhBB5OmstBglN/DeNGSbguUaGo4Nx5uXevy8zy3u8rdEu9/CWOyyLvKHTRTrI07J6AIGnGXfF3kmg==}
     engines: {node: ^22.18.0 || >=24.11.0}
     peerDependencies:
       '@babel/core': ^8.0.0
@@ -5570,7 +5570,7 @@ snapshots:
       '@babel/plugin-transform-react-jsx-development': 8.0.1(@babel/core@8.1.5)
       '@babel/plugin-transform-react-pure-annotations': 8.0.1(@babel/core@8.1.5)
 
-  '@babel/register@8.1.2(@babel/core@8.1.5)':
+  '@babel/register@8.1.5(@babel/core@8.1.5)':
     dependencies:
       '@babel/core': 8.1.5
       '@cspotcode/source-map-support': 0.8.1

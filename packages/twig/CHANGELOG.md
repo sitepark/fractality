@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [1.9.0](https://github.com/sitepark/fractality/compare/%40fractality%2Ftwig%401.8.0...%40fractality%2Ftwig%401.9.0) (2026-12-11)
+
+**Note:** Version bump only for package @fractality/twig
+
+
+
+
+
 # [1.8.0](https://github.com/sitepark/fractality/compare/%40fractality%2Ftwig%401.7.3...%40fractality%2Ftwig%401.8.0) (2026-11-24)
 
 **Note:** Version bump only for package @fractality/twig

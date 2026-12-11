@@ -1,6 +1,6 @@
 {
   "name": "@fractality/mandelbrot",
-  "version": "1.16.0",
+  "version": "1.17.0",
   "type": "module",
   "description": "The default theme for Fractality.",
   "main": "index.js",

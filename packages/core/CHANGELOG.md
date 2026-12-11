@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [0.9.0](https://github.com/sitepark/fractality/compare/%40fractality%2Fcore%400.8.0...%40fractality%2Fcore%400.9.0) (2026-12-11)
+
+### Performance Improvements
+
+* **core:** resolve each context reference once per pass ([#628](https://github.com/sitepark/fractality/issues/628)) ([0f60365](https://github.com/sitepark/fractality/commit/0f603654eb3ecf35f2a262b1fcad79600b4259c0))
+
+
 # [0.8.0](https://github.com/sitepark/fractality/compare/%40fractality%2Fcore%400.7.3...%40fractality%2Fcore%400.8.0) (2026-11-24)
 
 **Note:** Version bump only for package @fractality/core

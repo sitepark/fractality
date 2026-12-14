@@ -202,7 +202,7 @@ importers:
         version: 5.5.0
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.0))
+        version: 5.1.2(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0))
 
   examples/adapter-tests: {}
 
@@ -468,14 +468,14 @@ importers:
         specifier: ^7.3.0
         version: 7.3.0(rolldown@1.3.4)
       sass:
-        specifier: ^1.108.2
-        version: 1.108.2
+        specifier: ^1.109.0
+        version: 1.109.0
       vite:
         specifier: ^8.4.2
-        version: 8.4.2(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.0)
+        version: 8.4.2(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0)
       vite-plugin-static-copy:
         specifier: ^4.1.1
-        version: 4.1.1(vite@8.4.2(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.0))
+        version: 4.1.1(vite@8.4.2(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0))
 
   packages/nunjucks:
     dependencies:
@@ -4548,8 +4548,8 @@ packages:
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
 
-  sass@1.108.2:
-    resolution: {integrity: sha512-kugK8djotnG9HQRPTOf36asKYlxg8rWWsNLYHOgWDIVOiZQqlRfKBgF4XXM6kfw146kIDMvm57B4GIkvDSyTzA==}
+  sass@1.109.0:
+    resolution: {integrity: sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -6876,14 +6876,14 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vitest/mocker@5.1.2(vite@8.4.2(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.0))':
+  '@vitest/mocker@5.1.2(vite@8.4.2(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.2(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.0)
+      vite: 8.4.2(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0)
 
   '@vitest/spy@5.1.2': {}
 
@@ -9215,7 +9215,7 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  sass@1.108.2:
+  sass@1.109.0:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.2.1
@@ -9713,15 +9713,15 @@ snapshots:
       - bare-abort-controller
       - react-native-b4a
 
-  vite-plugin-static-copy@4.1.1(vite@8.4.2(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.0)):
+  vite-plugin-static-copy@4.1.1(vite@8.4.2(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0)):
     dependencies:
       chokidar: 3.6.0
       p-map: 7.1.1
       picocolors: 1.1.1
       tinyglobby: 0.2.17
-      vite: 8.4.2(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.0)
+      vite: 8.4.2(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0)
 
-  vite@8.4.2(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.0):
+  vite@8.4.2(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -9732,13 +9732,13 @@ snapshots:
       '@types/node': 26.6.11
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
-      sass: 1.108.2
+      sass: 1.109.0
       yaml: 2.9.0
 
-  vitest@5.1.2(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.0)):
+  vitest@5.1.2(@types/node@26.6.11)(vite@8.4.2(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.2(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.0))
+      '@vitest/mocker': 5.1.2(vite@8.4.2(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -9749,7 +9749,7 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.4.0
       tinyglobby: 0.2.17
-      vite: 8.4.2(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.0)
+      vite: 8.4.2(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.11

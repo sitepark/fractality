@@ -8,7 +8,7 @@
   },
   "devDependencies": {
     "@babel/preset-react": "^8.1.5",
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.11",
     "husky": "^9.1.7",
     "jest-extended": "^7.0.0",
     "lerna": "^10.1.3",

@@ -468,14 +468,14 @@ importers:
         specifier: ^7.3.0
         version: 7.3.0(rolldown@1.3.4)
       sass:
-        specifier: ^1.109.0
-        version: 1.109.0
+        specifier: ^2.3.0
+        version: 2.3.0
       vite:
         specifier: ^8.4.5
-        version: 8.4.5(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0)
+        version: 8.4.5(@types/node@26.6.11)(sass@2.3.0)(yaml@2.9.0)
       vite-plugin-static-copy:
         specifier: ^4.1.1
-        version: 4.1.1(vite@8.4.5(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0))
+        version: 4.1.1(vite@8.4.5(@types/node@26.6.11)(sass@2.3.0)(yaml@2.9.0))
 
   packages/nunjucks:
     dependencies:
@@ -4565,6 +4565,11 @@ packages:
 
   sass@1.109.0:
     resolution: {integrity: sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==}
+    engines: {node: '>=20.19.0'}
+    hasBin: true
+
+  sass@2.3.0:
+    resolution: {integrity: sha512-IGnEzj6u5vQjN/ns19Dafwesz8MuO3t4wXB4GkGKSP033LvGbO6k4ttG+0NUZnLsQCsvd6/S4+1pWL8sZguTtA==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -9225,6 +9230,15 @@ snapshots:
       source-map-js: 1.3.0
     optionalDependencies:
       '@parcel/watcher': 2.6.0
+    optional: true
+
+  sass@2.3.0:
+    dependencies:
+      chokidar: 5.0.0
+      immutable: 5.2.1
+      source-map-js: 1.3.0
+    optionalDependencies:
+      '@parcel/watcher': 2.6.0
 
   scheduler@0.28.0: {}
 
@@ -9704,13 +9718,13 @@ snapshots:
       - bare-abort-controller
       - react-native-b4a
 
-  vite-plugin-static-copy@4.1.1(vite@8.4.5(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0)):
+  vite-plugin-static-copy@4.1.1(vite@8.4.5(@types/node@26.6.11)(sass@2.3.0)(yaml@2.9.0)):
     dependencies:
       chokidar: 3.6.0
       p-map: 7.1.1
       picocolors: 1.1.1
       tinyglobby: 0.2.17
-      vite: 8.4.5(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0)
+      vite: 8.4.5(@types/node@26.6.11)(sass@2.3.0)(yaml@2.9.0)
 
   vite@8.4.5(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0):
     dependencies:
@@ -9724,6 +9738,20 @@ snapshots:
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
       sass: 1.109.0
+      yaml: 2.9.0
+
+  vite@8.4.5(@types/node@26.6.11)(sass@2.3.0)(yaml@2.9.0):
+    dependencies:
+      lightningcss: 1.33.0
+      picomatch: 4.0.7
+      postcss: 8.5.35
+      rolldown: 1.5.1
+      tinyglobby: 0.2.17
+    optionalDependencies:
+      '@types/node': 26.6.11
+      fsevents: 2.3.3
+      napi-windows-process-start-time: 0.1.0
+      sass: 2.3.0
       yaml: 2.9.0
 
   vitest@5.1.2(@types/node@26.6.11)(vite@8.4.5(@types/node@26.6.11)(sass@1.109.0)(yaml@2.9.0)):
